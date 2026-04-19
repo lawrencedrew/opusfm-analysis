@@ -1,0 +1,21 @@
+[project]
+name = "opusfm-analysis"
+version = "0.1.0"
+description = "Data analysis workflow for OPUSFM task data"
+authors = ["you"]
+requires-python = ">=3.11"
+
+[feature]
+default = ["pandas", "openpyxl", "matplotlib", "seaborn", "jupyterlab"]
+
+[pixi]
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = ">=3.11,<3.12"
+pandas = "*"
+openpyxl = "*"
+matplotlib = "*"
+seaborn = "*"
+jupyterlab = "*"

@@ -1,0 +1,8 @@
+data.xlsx
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+report/

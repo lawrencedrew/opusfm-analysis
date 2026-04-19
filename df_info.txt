@@ -1,0 +1,65 @@
+<class 'pandas.DataFrame'>
+RangeIndex: 70414 entries, 0 to 70413
+Data columns (total 58 columns):
+ #   Column                           Non-Null Count  Dtype         
+---  ------                           --------------  -----         
+ 0   supplier                         70413 non-null  str           
+ 1   clientName                       70411 non-null  str           
+ 2   LoggedTaskType                   70411 non-null  str           
+ 3   Disc2Discipline                  70411 non-null  str           
+ 4   taskStatus                       70411 non-null  str           
+ 5   TaskNumber                       70411 non-null  float64       
+ 6   Task #                           70412 non-null  float64       
+ 7   attendanceCount                  70276 non-null  float64       
+ 8   costValue                        70412 non-null  float64       
+ 9   ppmAssetCost                     70412 non-null  float64       
+ 10  OriginalQuotedValue              70248 non-null  float64       
+ 11  QteLabourValue                   4298 non-null   float64       
+ 12  QtematerialsValue                4166 non-null   float64       
+ 13  timeOnSite(Mins)                 67326 non-null  float64       
+ 14  TOS(Hr)                          67326 non-null  float64       
+ 15  fiStage                          70411 non-null  str           
+ 16  taskPriority                     70275 non-null  str           
+ 17  logdate                          70411 non-null  datetime64[us]
+ 18  TSK_TASK_Due                     70275 non-null  datetime64[us]
+ 19  ppmDueDate                       62191 non-null  datetime64[us]
+ 20  AttendedDate                     70411 non-null  datetime64[us]
+ 21  completionDate                   67414 non-null  datetime64[us]
+ 22  eta                              69134 non-null  datetime64[us]
+ 23  buildingName                     70411 non-null  str           
+ 24  branch                           70411 non-null  str           
+ 25  BLD_POSTCODE                     70411 non-null  str           
+ 26  BLD_Outcode                      70411 non-null  str           
+ 27  Region                           70411 non-null  str           
+ 28  FirstAllocatedEngineer           69133 non-null  str           
+ 29  FirstEngineer                    69133 non-null  str           
+ 30  PMVDisciplines                   70411 non-null  str           
+ 31  Compliance                       68021 non-null  str           
+ 32  Column                           70411 non-null  str           
+ 33  attSla                           70275 non-null  str           
+ 34  comSla                           70411 non-null  str           
+ 35  firstFix                         70411 non-null  str           
+ 36  appUsedText                      70411 non-null  str           
+ 37  LastEngineer                     69133 non-null  str           
+ 38  recallTask                       70411 non-null  str           
+ 39  warrantyTask                     70411 non-null  str           
+ 40  BuildingStatus                   70411 non-null  str           
+ 41  buildingStatusNew                70411 non-null  str           
+ 42  matsUsed                         69134 non-null  str           
+ 43  uplifted                         70411 non-null  str           
+ 44  taskAssignedDate                 70275 non-null  datetime64[us]
+ 45  firstAttendanceScanInDate        67325 non-null  datetime64[us]
+ 46  appliedValue                     70412 non-null  float64       
+ 47  applicationDate                  67198 non-null  datetime64[us]
+ 48  CostOfMaterials                  67079 non-null  float64       
+ 49  certifiedBy (groups)             70411 non-null  str           
+ 50  logdateWithtime                  70411 non-null  datetime64[us]
+ 51  calendarCompletionDateYear       67414 non-null  float64       
+ 52  calendarCompletionDateYearMonth  67414 non-null  str           
+ 53  invoiceVerificationDate          67073 non-null  datetime64[us]
+ 54  certificationDate                67050 non-null  datetime64[us]
+ 55  rowGuid                          70411 non-null  str           
+ 56  GUID2                            70411 non-null  str           
+ 57  intervalName                     62191 non-null  str           
+dtypes: datetime64[us](12), float64(13), str(33)
+memory usage: 31.2 MB
